@@ -1,5 +1,7 @@
 # Kaida - Raízes do Esquecimento
 
+*[Read this in English](README.en.md)*
+
 Metroidvania 2D desenvolvido em Unity 2022.3 para a disciplina de
 Desenvolvimento de Jogos Digitais, do curso de Ciência da Computação.
 
@@ -10,7 +12,7 @@ restou da própria memória.
 
 - Fabrício Júnio Almeida Dias
 - Camila Pereira Raimundo
-- Luan Miranda Padilha
+- Luan Padilha Miranda
 - Kauã Limão Nunes
 
 ## Como jogar
